@@ -1,0 +1,1 @@
+{"name":"Local: fourfriend","url":"e:\\WEB\\PROJECTS\\cse-fundamental\\fourfriend.c","tests":[{"id":1795190048001,"input":"80 65 70 90","output":"Nabil"},{"id":1795190074823,"input":"90 65 70 90","output":"Tie"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\WEB\\PROJECTS\\cse-fundamental\\fourfriend.c","group":"local","local":true}

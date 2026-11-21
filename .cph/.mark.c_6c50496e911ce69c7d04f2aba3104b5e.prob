@@ -1,0 +1,1 @@
+{"name":"Local: mark","url":"e:\\WEB\\PROJECTS\\cse-fundamental\\mark.c","tests":[{"id":1795192570096,"input":"5 10 7\n10 7 8 10","output":"0"},{"id":1795192935838,"input":"4 100 60\n100 0 0","output":"-1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\WEB\\PROJECTS\\cse-fundamental\\mark.c","group":"local","local":true}
